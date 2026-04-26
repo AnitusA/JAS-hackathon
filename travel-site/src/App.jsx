@@ -9,8 +9,8 @@ const packages = [
     country: 'India',
     duration: '4 Days - 2 Nights',
     discount: '83% off',
-    price: '$250',
-    oldPrice: '$1500',
+    price: 'INR 250',
+    oldPrice: 'INR 1500',
     image:
       'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80',
   },
@@ -20,8 +20,8 @@ const packages = [
     country: 'India',
     duration: '4 Days - 2 Nights',
     discount: '83% off',
-    price: '$250',
-    oldPrice: '$1500',
+    price: 'INR 250',
+    oldPrice: 'INR 1500',
     image:
       'https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=900&q=80',
   },
@@ -31,8 +31,8 @@ const packages = [
     country: 'India',
     duration: '4 Days - 2 Nights',
     discount: '83% off',
-    price: '$250',
-    oldPrice: '$1500',
+    price: 'INR 250',
+    oldPrice: 'INR 1500',
     image:
       'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80',
   },
@@ -42,8 +42,8 @@ const packages = [
     country: 'Indonesia',
     duration: '5 Days - 4 Nights',
     discount: '75% off',
-    price: '$320',
-    oldPrice: '$1280',
+    price: 'INR 320',
+    oldPrice: 'INR 1280',
     image:
       'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80',
   },
@@ -53,8 +53,8 @@ const packages = [
     country: 'Switzerland',
     duration: '6 Days - 5 Nights',
     discount: '68% off',
-    price: '$410',
-    oldPrice: '$1320',
+    price: 'INR 410',
+    oldPrice: 'INR 1320',
     image:
       'https://images.unsplash.com/photo-1516569425522-4b3f8c5cf1f3?auto=format&fit=crop&w=900&q=80',
   },
@@ -64,8 +64,8 @@ const packages = [
     country: 'United Arab Emirates',
     duration: '4 Days - 3 Nights',
     discount: '62% off',
-    price: '$280',
-    oldPrice: '$740',
+    price: 'INR 280',
+    oldPrice: 'INR 740',
     image:
       'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80',
   },
@@ -75,8 +75,8 @@ const packages = [
     country: 'Thailand',
     duration: '5 Days - 4 Nights',
     discount: '71% off',
-    price: '$265',
-    oldPrice: '$910',
+    price: 'INR 265',
+    oldPrice: 'INR 910',
     image:
       'https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=900&q=80',
   },
@@ -86,8 +86,8 @@ const packages = [
     country: 'France',
     duration: '3 Days - 2 Nights',
     discount: '54% off',
-    price: '$190',
-    oldPrice: '$410',
+    price: 'INR 190',
+    oldPrice: 'INR 410',
     image:
       'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80',
   },
@@ -97,8 +97,8 @@ const packages = [
     country: 'Japan',
     duration: '5 Days - 4 Nights',
     discount: '65% off',
-    price: '$340',
-    oldPrice: '$970',
+    price: 'INR 340',
+    oldPrice: 'INR 970',
     image:
       'https://images.unsplash.com/photo-1540959375944-7049f642e9da?auto=format&fit=crop&w=900&q=80',
   },
@@ -108,8 +108,8 @@ const packages = [
     country: 'Italy',
     duration: '4 Days - 3 Nights',
     discount: '58% off',
-    price: '$275',
-    oldPrice: '$655',
+    price: 'INR 275',
+    oldPrice: 'INR 655',
     image:
       'https://images.unsplash.com/photo-1552832860-cfb67165eaf0?auto=format&fit=crop&w=900&q=80',
   },
@@ -119,8 +119,8 @@ const packages = [
     country: 'Spain',
     duration: '4 Days - 3 Nights',
     discount: '61% off',
-    price: '$245',
-    oldPrice: '$630',
+    price: 'INR 245',
+    oldPrice: 'INR 630',
     image:
       'https://images.unsplash.com/photo-1583509132746-187c5fad4ffd?auto=format&fit=crop&w=900&q=80',
   },
@@ -130,8 +130,8 @@ const packages = [
     country: 'New Zealand',
     duration: '7 Days - 6 Nights',
     discount: '72% off',
-    price: '$580',
-    oldPrice: '$2070',
+    price: 'INR 580',
+    oldPrice: 'INR 2070',
     image:
       'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=80',
   },
@@ -253,7 +253,7 @@ function App() {
                   type="button"
                   key={mode.label}
                   onClick={() => setSelectedMode(mode.label)}
-                  className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
+                  className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors INR {
                     selectedMode === mode.label ? 'bg-brand-500 text-white' : 'bg-slate-100 text-slate-600'
                   }`}
                 >
@@ -270,7 +270,7 @@ function App() {
                     key={tripType}
                     type="button"
                     onClick={() => setSelectedTripType(tripType)}
-                    className={`rounded-md px-4 py-1 text-sm font-semibold transition-colors ${
+                    className={`rounded-md px-4 py-1 text-sm font-semibold transition-colors INR {
                       selectedTripType === tripType ? 'bg-brand-500 text-white' : 'bg-white text-slate-700'
                     }`}
                   >
@@ -280,7 +280,7 @@ function App() {
                 <button
                   type="button"
                   onClick={() => setSelectedCabin('Premium Economy')}
-                  className={`ml-0 rounded-md px-4 py-1 text-sm font-semibold transition-colors md:ml-auto ${
+                  className={`ml-0 rounded-md px-4 py-1 text-sm font-semibold transition-colors md:ml-auto INR {
                     selectedCabin === 'Premium Economy' ? 'bg-orange-500 text-white' : 'bg-white text-slate-700'
                   }`}
                 >
@@ -391,7 +391,7 @@ function App() {
         <div className="relative">
           <div className="absolute -left-8 top-0 h-32 w-32 rounded-3xl bg-orange-500 md:-left-12 md:h-48 md:w-48"></div>
           <img
-            src="https://ibb.co/RpPnvTZ5"
+            src="https://plus.unsplash.com/premium_photo-1663088923485-58685ba14d5f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
             alt="Travel Around The World"
             className="relative z-10 rounded-2xl object-cover shadow-lg h-80 w-full md:h-96"
           />
@@ -586,9 +586,9 @@ function App() {
                 <button
                   type="button"
                   key={index}
-                  aria-label={`Go to package screen ${index + 1}`}
+                  aria-label={`Go to package screen INR {index + 1}`}
                   onClick={() => setPackagePage(index)}
-                  className={`h-3.5 w-3.5 rounded-full border transition-all ${
+                  className={`h-3.5 w-3.5 rounded-full border transition-all INR {
                     index === packagePage
                       ? 'scale-110 border-orange-400 bg-orange-400'
                       : 'border-slate-300 bg-slate-200 hover:bg-slate-300'
